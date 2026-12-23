@@ -72,9 +72,11 @@ The package ships with config-plugin support. Add `blackcube/injector` to your p
 
 ```php
 // config/common/bootstrap.php (shipped with package)
-static function (ContainerInterface $container): void {
-    Injector::init($container);
-};
+return [
+    static function (ContainerInterface $container): void {
+        Injector::init($container);
+    },
+];
 ```
 
 No manual setup required.
