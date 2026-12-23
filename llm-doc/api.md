@@ -5,8 +5,7 @@ All methods are static. Single state: `private static ?ContainerInterface $conta
 | Method | Returns | Behaviour |
 |---|---|---|
 | `init(ContainerInterface $container)` | `void` | stores the container; a second call replaces it |
-| `get(string $id)` | `mixed` | `$container->get($id)` |
-| `get(array $definition)` | `mixed` | `$container->get(Factory::class)->create($definition)` (`Injector.php:39`) |
+| `get(string\|array $id): mixed` | `mixed` | one method (`Injector.php:33`). String `$id`: `$container->get($id)` (`Injector.php:40`). Array `$id` (definition): `$container->get(Factory::class)->create($id)` (`Injector.php:39`) |
 | `has(string $id)` | `bool` | `$container->has($id)`; `false` before `init()` |
 
 ## Before `init()`

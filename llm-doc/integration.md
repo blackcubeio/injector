@@ -20,8 +20,8 @@ use Blackcube\Injector\Injector as BlackcubeInjector;
 BlackcubeInjector::init($container);
 ```
 
-- Slim: `demo-slim/config/bootstrap.php:21`.
-- Laravel: in the service provider's `boot()`, `BlackcubeInjector::init($this->app)` (`ssr/src/Laravel/BlackcubeServiceProvider.php:138`).
+- Slim: `starter-slim/config/bootstrap.php:21`.
+- Laravel: in the service provider's `boot()`, `BlackcubeInjector::init($this->app)` (`ssr/src/Laravel/BlackcubeServiceProvider.php:136`).
 
 ## 2. When to use `Injector`
 
